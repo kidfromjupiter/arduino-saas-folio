@@ -1,0 +1,14 @@
+title: "AI powered arduino programmer"
+description: >
+  A fun little project that combined my love of arduinos and web dev. A client wanted a POC of
+  an AI powered arduino web programmer. I had to learn how webserial worked and the protocols from 
+  which arduinos were programmed. I ended up writing my own little version of avrdude for the web only to find out
+  its been done before in a much better way by user 'noopcat' on github. 
+
+  I decided to fork her repo and port it over to typescript and we shipped it to the client with Monaco Editor
+  and the rest is history
+status: "finished" # one of: ongoing | abandoned | finished
+startedAt: "2024-10-01" # ISO dates are easiest
+thumbnail: "avrgirl.png" # path inside repo OR full URL
+noRepo: true
+
